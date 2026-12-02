@@ -3,8 +3,6 @@
 https://afbtv.siar.us/live/afbtv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CubMu - Ahsan TV" group-title="CUBMU-INDONESIA",CubMu - Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CubMu - Ajwa TV (1080p)" group-title="CUBMU-INDONESIA",CubMu - Ajwa TV (1080p)
-http://ikitv.sqn.at:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CubMu - AKTV (1080p) [Not 24/7]" group-title="CUBMU-INDONESIA",CubMu - AKTV (1080p) [Not 24/7]
 https://akativi.siar.us/live/akativi.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CubMu - Al-Bahjah TV (1080p)" group-title="CUBMU-INDONESIA",CubMu - Al-Bahjah TV (1080p)
@@ -197,8 +195,8 @@ https://parahyangan.staratv.id/hls/0/stream.m3u8
 http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CubMu - Sultra TV (720p) [Not 24/7]" group-title="CUBMU-INDONESIA",CubMu - Sultra TV (720p) [Not 24/7]
 http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CubMu - Surau TV (720p)" group-title="CUBMU-INDONESIA",CubMu - Surau TV (720p)
-http://ikitv.sqn.at:8000/play/a00l/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CubMu - Surau TV" group-title="CUBMU-INDONESIA",CubMu - Surau TV
+https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CubMu - TATV (720p) [Not 24/7]" group-title="CUBMU-INDONESIA",CubMu - TATV (720p) [Not 24/7]
 https://v2.siar.us/tatv/live.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CubMu - Tegar TV Lampung (480p)" group-title="CUBMU-INDONESIA",CubMu - Tegar TV Lampung (480p)
@@ -304,9 +302,6 @@ https://afbtv.siar.us/live/afbtv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ahsan TV" group-title="IPTV-PRO",Ahsan TV
 #EXTINF:-1 tvg-id="AhsanTV.id@SD" tvg-logo="https://i.imgur.com/dZdUbYd.png" group-title="Religious",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Ajwa TV (1080p)" group-title="IPTV-PRO",Ajwa TV (1080p)
-#EXTINF:-1 tvg-id="AjwaTV.id@SD" tvg-logo="https://i.imgur.com/JXjbUhB.png" group-title="General",Ajwa TV (1080p)
-http://ikitv.sqn.at:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AKTV (1080p) [Not 24/7]" group-title="IPTV-PRO",AKTV (1080p) [Not 24/7]
 #EXTINF:-1 tvg-id="AKTV.id@SD" tvg-logo="https://i.imgur.com/DUY5WXf.png" http-referrer="https://aktvuhfdigital.tv/Livestream/aktv" group-title="General",AKTV (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv
@@ -375,9 +370,10 @@ http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u
 #EXTINF:-1 tvg-id="" tvg-name="BMS TV (720p) [Not 24/7]" group-title="IPTV-PRO",BMS TV (720p) [Not 24/7]
 #EXTINF:-1 tvg-id="BMSTV.id@SD" tvg-logo="https://i.imgur.com/snMxng5.png" group-title="Undefined",BMS TV (720p) [Not 24/7]
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BN Channel (1080p)" group-title="IPTV-PRO",BN Channel (1080p)
-#EXTINF:-1 tvg-id="BNChannel.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png" group-title="News",BN Channel (1080p)
-http://ikitv.sqn.at:8000/play/a01l/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BN Channel (720p)" group-title="IPTV-PRO",BN Channel (720p)
+#EXTINF:-1 tvg-id="BNChannel.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png" http-referrer="https://youtv.live/" group-title="News",BN Channel (720p)
+#EXTVLCOPT:http-referrer=https://youtv.live/
+https://flv.intechmedia.net/live/ch112.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BRTV (Indonesia) (720p)" group-title="IPTV-PRO",BRTV (Indonesia) (720p)
 #EXTINF:-1 tvg-id="BRTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" group-title="Undefined",BRTV (Indonesia) (720p)
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
@@ -733,9 +729,9 @@ https://ssfm.siar.us/ssfm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sultra TV (720p) [Not 24/7]" group-title="IPTV-PRO",Sultra TV (720p) [Not 24/7]
 #EXTINF:-1 tvg-id="SultraTV.id@SD" tvg-logo="https://i.imgur.com/cmpbNJz.png" group-title="Undefined",Sultra TV (720p) [Not 24/7]
 http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Surau TV (720p)" group-title="IPTV-PRO",Surau TV (720p)
-#EXTINF:-1 tvg-id="SurauTV.id@SD" tvg-logo="https://i.imgur.com/CKoxcWL.png" group-title="Undefined",Surau TV (720p)
-http://ikitv.sqn.at:8000/play/a00l/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Surau TV" group-title="IPTV-PRO",Surau TV
+#EXTINF:-1 tvg-id="SurauTV.id@SD" tvg-logo="https://i.imgur.com/CKoxcWL.png" group-title="Undefined",Surau TV
+https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TATV (720p) [Not 24/7]" group-title="IPTV-PRO",TATV (720p) [Not 24/7]
 #EXTINF:-1 tvg-id="TATV.id@SD" tvg-logo="https://i.imgur.com/1f0EC7t.png" group-title="Undefined",TATV (720p) [Not 24/7]
 https://v2.siar.us/tatv/live.sdp/playlist.m3u8
